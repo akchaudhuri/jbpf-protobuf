@@ -1,5 +1,6 @@
-ARG builder_image
-ARG builder_image_tag
+# advaya: defaults name the image built from deploy/azurelinux.Dockerfile in the same build.
+ARG builder_image=jbpfp-azurelinux
+ARG builder_image_tag=latest
 FROM ${builder_image}:${builder_image_tag} AS builder
 
 WORKDIR /jbpf-protobuf/build
